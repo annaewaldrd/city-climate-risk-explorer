@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+folium
+matplotlib
+jupyterlab
+ipywidgets
+python-dateutil
+notebook

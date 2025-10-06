@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f52f68c37741ff8cb101e741f6264fd0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f52f68c37741ff8cb101e741f6264fd0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f52f68c37741ff8cb101e741f6264fd0 = L.map(
+                "map_f52f68c37741ff8cb101e741f6264fd0",
+                {
+                    center: [34.598175, 5.978875],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3d870f85761ae21abce254b5112ff3ab = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3d870f85761ae21abce254b5112ff3ab.addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+            var circle_marker_8d28b0efc8be04e65a86b18e181eef42 = L.circleMarker(
+                [52.52, 13.405],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_ecacee94665b9132479e093951912c8c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe11171735e6a13d97049f1b37a8ac2b = $(`<div id="html_fe11171735e6a13d97049f1b37a8ac2b" style="width: 100.0%; height: 100.0%;">         <b>Berlin</b><br/>         Risk score: 0.20<br/>         Mean temp: 10.9 °C<br/>         Mean precip: 1.68 mm<br/>         <a href='outputs/timeseries/Berlin_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_ecacee94665b9132479e093951912c8c.setContent(html_fe11171735e6a13d97049f1b37a8ac2b);
+            
+        
+
+        circle_marker_8d28b0efc8be04e65a86b18e181eef42.bindPopup(popup_ecacee94665b9132479e093951912c8c)
+        ;
+
+        
+    
+    
+            var circle_marker_7fa5417442051654bb5e897ce59f77b5 = L.circleMarker(
+                [48.137, 11.575],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_149e92065817413e06b63a2d200691ab = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_55d89ddb1b3276770402ff8104d3f001 = $(`<div id="html_55d89ddb1b3276770402ff8104d3f001" style="width: 100.0%; height: 100.0%;">         <b>Munich</b><br/>         Risk score: 0.32<br/>         Mean temp: 9.7 °C<br/>         Mean precip: 3.47 mm<br/>         <a href='outputs/timeseries/Munich_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_149e92065817413e06b63a2d200691ab.setContent(html_55d89ddb1b3276770402ff8104d3f001);
+            
+        
+
+        circle_marker_7fa5417442051654bb5e897ce59f77b5.bindPopup(popup_149e92065817413e06b63a2d200691ab)
+        ;
+
+        
+    
+    
+            var circle_marker_3b594e5821403d0a67d8a16004d2a9e5 = L.circleMarker(
+                [53.551, 9.993],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_91249b28e25bc532e6352ac2010c43b3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1e51d9781db923900b4288d97d253d40 = $(`<div id="html_1e51d9781db923900b4288d97d253d40" style="width: 100.0%; height: 100.0%;">         <b>Hamburg</b><br/>         Risk score: 0.23<br/>         Mean temp: 10.3 °C<br/>         Mean precip: 2.25 mm<br/>         <a href='outputs/timeseries/Hamburg_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_91249b28e25bc532e6352ac2010c43b3.setContent(html_1e51d9781db923900b4288d97d253d40);
+            
+        
+
+        circle_marker_3b594e5821403d0a67d8a16004d2a9e5.bindPopup(popup_91249b28e25bc532e6352ac2010c43b3)
+        ;
+
+        
+    
+    
+            var circle_marker_a54374b166e70b00a6e7f5a4064e7906 = L.circleMarker(
+                [51.5074, -0.1278],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_48b4f5030ae9d6e16a0eda59f2a89b9e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7557ec505c784b33e402cd403191a52c = $(`<div id="html_7557ec505c784b33e402cd403191a52c" style="width: 100.0%; height: 100.0%;">         <b>London</b><br/>         Risk score: 0.23<br/>         Mean temp: 11.2 °C<br/>         Mean precip: 1.96 mm<br/>         <a href='outputs/timeseries/London_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_48b4f5030ae9d6e16a0eda59f2a89b9e.setContent(html_7557ec505c784b33e402cd403191a52c);
+            
+        
+
+        circle_marker_a54374b166e70b00a6e7f5a4064e7906.bindPopup(popup_48b4f5030ae9d6e16a0eda59f2a89b9e)
+        ;
+
+        
+    
+    
+            var circle_marker_c99f4aa3ecd475caa7e48a24d1766b5f = L.circleMarker(
+                [55.6761, 12.5683],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_11a206a55f6d413a4ed8756cba90156d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_06137a2cdab673c54aeff4faabe5e105 = $(`<div id="html_06137a2cdab673c54aeff4faabe5e105" style="width: 100.0%; height: 100.0%;">         <b>Copenhagen</b><br/>         Risk score: 0.22<br/>         Mean temp: 9.9 °C<br/>         Mean precip: 2.23 mm<br/>         <a href='outputs/timeseries/Copenhagen_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_11a206a55f6d413a4ed8756cba90156d.setContent(html_06137a2cdab673c54aeff4faabe5e105);
+            
+        
+
+        circle_marker_c99f4aa3ecd475caa7e48a24d1766b5f.bindPopup(popup_11a206a55f6d413a4ed8756cba90156d)
+        ;
+
+        
+    
+    
+            var circle_marker_4933cc132ee92ae2311ee14b8060e5ff = L.circleMarker(
+                [47.3769, 8.5417],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_8629262c06eab7ecf6ce5da28bd9aae6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fae30cb725c589126d01ad50a1e62e3e = $(`<div id="html_fae30cb725c589126d01ad50a1e62e3e" style="width: 100.0%; height: 100.0%;">         <b>Zurich</b><br/>         Risk score: 0.38<br/>         Mean temp: 10.3 °C<br/>         Mean precip: 3.95 mm<br/>         <a href='outputs/timeseries/Zurich_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_8629262c06eab7ecf6ce5da28bd9aae6.setContent(html_fae30cb725c589126d01ad50a1e62e3e);
+            
+        
+
+        circle_marker_4933cc132ee92ae2311ee14b8060e5ff.bindPopup(popup_8629262c06eab7ecf6ce5da28bd9aae6)
+        ;
+
+        
+    
+    
+            var circle_marker_71e180b16f8b8a2b454e42940b4d1a23 = L.circleMarker(
+                [48.8566, 2.3522],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_0533f4a70c7f3bf18ab4829918d6fcd6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_57f3b53f3e94e1dcab9e79f62ac160f2 = $(`<div id="html_57f3b53f3e94e1dcab9e79f62ac160f2" style="width: 100.0%; height: 100.0%;">         <b>Paris</b><br/>         Risk score: 0.24<br/>         Mean temp: 12.0 °C<br/>         Mean precip: 1.93 mm<br/>         <a href='outputs/timeseries/Paris_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_0533f4a70c7f3bf18ab4829918d6fcd6.setContent(html_57f3b53f3e94e1dcab9e79f62ac160f2);
+            
+        
+
+        circle_marker_71e180b16f8b8a2b454e42940b4d1a23.bindPopup(popup_0533f4a70c7f3bf18ab4829918d6fcd6)
+        ;
+
+        
+    
+    
+            var circle_marker_b874c2e092798653374a23cc8664143a = L.circleMarker(
+                [41.9028, 12.4964],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_82211b0b7d2113311e9a5f3af62f6c3c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_14e526e6188a96ec3a5c0a8a3e018c1c = $(`<div id="html_14e526e6188a96ec3a5c0a8a3e018c1c" style="width: 100.0%; height: 100.0%;">         <b>Rome</b><br/>         Risk score: 0.36<br/>         Mean temp: 17.1 °C<br/>         Mean precip: 1.92 mm<br/>         <a href='outputs/timeseries/Rome_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_82211b0b7d2113311e9a5f3af62f6c3c.setContent(html_14e526e6188a96ec3a5c0a8a3e018c1c);
+            
+        
+
+        circle_marker_b874c2e092798653374a23cc8664143a.bindPopup(popup_82211b0b7d2113311e9a5f3af62f6c3c)
+        ;
+
+        
+    
+    
+            var circle_marker_7dbab5a864f353ee76662dc684331e27 = L.circleMarker(
+                [40.7128, -74.006],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_2ab7ef35bc757e60595a3c150fb962fd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c0c6b71c76c42186abfe91b54c32074c = $(`<div id="html_c0c6b71c76c42186abfe91b54c32074c" style="width: 100.0%; height: 100.0%;">         <b>New York</b><br/>         Risk score: 0.44<br/>         Mean temp: 13.1 °C<br/>         Mean precip: 3.73 mm<br/>         <a href='outputs/timeseries/New_York_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_2ab7ef35bc757e60595a3c150fb962fd.setContent(html_c0c6b71c76c42186abfe91b54c32074c);
+            
+        
+
+        circle_marker_7dbab5a864f353ee76662dc684331e27.bindPopup(popup_2ab7ef35bc757e60595a3c150fb962fd)
+        ;
+
+        
+    
+    
+            var circle_marker_7ff563c153be8ba6b31bee85a9e59fb1 = L.circleMarker(
+                [34.0522, -118.2437],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_dfe4e2822ad66b083f5482187331514d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_53bf4b968814b80764284451003d007f = $(`<div id="html_53bf4b968814b80764284451003d007f" style="width: 100.0%; height: 100.0%;">         <b>Los Angeles</b><br/>         Risk score: 0.26<br/>         Mean temp: 17.6 °C<br/>         Mean precip: 1.05 mm<br/>         <a href='outputs/timeseries/Los_Angeles_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_dfe4e2822ad66b083f5482187331514d.setContent(html_53bf4b968814b80764284451003d007f);
+            
+        
+
+        circle_marker_7ff563c153be8ba6b31bee85a9e59fb1.bindPopup(popup_dfe4e2822ad66b083f5482187331514d)
+        ;
+
+        
+    
+    
+            var circle_marker_1fba955e7230adece41064fe73bc5e78 = L.circleMarker(
+                [35.6895, 139.6917],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_576ab71982500483b402ad191091eb47 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_713daf256dbe4e8370b2eddec783b594 = $(`<div id="html_713daf256dbe4e8370b2eddec783b594" style="width: 100.0%; height: 100.0%;">         <b>Tokyo</b><br/>         Risk score: 0.68<br/>         Mean temp: 16.6 °C<br/>         Mean precip: 5.12 mm<br/>         <a href='outputs/timeseries/Tokyo_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_576ab71982500483b402ad191091eb47.setContent(html_713daf256dbe4e8370b2eddec783b594);
+            
+        
+
+        circle_marker_1fba955e7230adece41064fe73bc5e78.bindPopup(popup_576ab71982500483b402ad191091eb47)
+        ;
+
+        
+    
+    
+            var circle_marker_0f5ea479354655d0cde783d1e5ef659d = L.circleMarker(
+                [-33.8688, 151.2093],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_ee53f9084c145803ad7d8c400e679d32 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5b1a2348bcd109d268dd61f0156b9fba = $(`<div id="html_5b1a2348bcd109d268dd61f0156b9fba" style="width: 100.0%; height: 100.0%;">         <b>Sydney</b><br/>         Risk score: 0.52<br/>         Mean temp: 18.7 °C<br/>         Mean precip: 2.89 mm<br/>         <a href='outputs/timeseries/Sydney_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_ee53f9084c145803ad7d8c400e679d32.setContent(html_5b1a2348bcd109d268dd61f0156b9fba);
+            
+        
+
+        circle_marker_0f5ea479354655d0cde783d1e5ef659d.bindPopup(popup_ee53f9084c145803ad7d8c400e679d32)
+        ;
+
+        
+    
+    
+            var circle_marker_9e49429672842b2c832e4a27b851ab78 = L.circleMarker(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_13409500757d726ed20272705378f24a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_128492daa3d84445ff5f5aebc3364f82 = $(`<div id="html_128492daa3d84445ff5f5aebc3364f82" style="width: 100.0%; height: 100.0%;">         <b>Delhi</b><br/>         Risk score: 0.67<br/>         Mean temp: 25.4 °C<br/>         Mean precip: 2.42 mm<br/>         <a href='outputs/timeseries/Delhi_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_13409500757d726ed20272705378f24a.setContent(html_128492daa3d84445ff5f5aebc3364f82);
+            
+        
+
+        circle_marker_9e49429672842b2c832e4a27b851ab78.bindPopup(popup_13409500757d726ed20272705378f24a)
+        ;
+
+        
+    
+    
+            var circle_marker_48c9bf3f8e71097c3475a02149ba766a = L.circleMarker(
+                [27.7172, 85.324],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_01d76900776057cef1f91b9f50bdb410 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_74f0c0a8dffc3a8dee520f5ee7618f0d = $(`<div id="html_74f0c0a8dffc3a8dee520f5ee7618f0d" style="width: 100.0%; height: 100.0%;">         <b>Kathmandu</b><br/>         Risk score: 0.64<br/>         Mean temp: 19.1 °C<br/>         Mean precip: 4.02 mm<br/>         <a href='outputs/timeseries/Kathmandu_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_01d76900776057cef1f91b9f50bdb410.setContent(html_74f0c0a8dffc3a8dee520f5ee7618f0d);
+            
+        
+
+        circle_marker_48c9bf3f8e71097c3475a02149ba766a.bindPopup(popup_01d76900776057cef1f91b9f50bdb410)
+        ;
+
+        
+    
+    
+            var circle_marker_123488cf40c590bb979a338439d37d81 = L.circleMarker(
+                [-0.1807, -78.4678],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_79a29fc4c4d0cb084177dfb02c3cf731 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1a728637ab446c675dca798c35c9a33f = $(`<div id="html_1a728637ab446c675dca798c35c9a33f" style="width: 100.0%; height: 100.0%;">         <b>Quito</b><br/>         Risk score: 0.60<br/>         Mean temp: 17.8 °C<br/>         Mean precip: 3.85 mm<br/>         <a href='outputs/timeseries/Quito_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_79a29fc4c4d0cb084177dfb02c3cf731.setContent(html_1a728637ab446c675dca798c35c9a33f);
+            
+        
+
+        circle_marker_123488cf40c590bb979a338439d37d81.bindPopup(popup_79a29fc4c4d0cb084177dfb02c3cf731)
+        ;
+
+        
+    
+    
+            var circle_marker_a18c6e23814077031c0a936b278450b4 = L.circleMarker(
+                [21.3069, -157.8583],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+    
+        var popup_944968cdaa468bb1e4efb8c9602cc431 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_97bce7fc53b451d63ef37508525f1134 = $(`<div id="html_97bce7fc53b451d63ef37508525f1134" style="width: 100.0%; height: 100.0%;">         <b>Honolulu</b><br/>         Risk score: 0.58<br/>         Mean temp: 25.1 °C<br/>         Mean precip: 1.93 mm<br/>         <a href='outputs/timeseries/Honolulu_timeseries.png' target='_blank'>View time series</a>         </div>`)[0];
+                popup_944968cdaa468bb1e4efb8c9602cc431.setContent(html_97bce7fc53b451d63ef37508525f1134);
+            
+        
+
+        circle_marker_a18c6e23814077031c0a936b278450b4.bindPopup(popup_944968cdaa468bb1e4efb8c9602cc431)
+        ;
+
+        
+    
+    
+            var heat_map_68592364d04bf450ec302a3fd2838714 = L.heatLayer(
+                [[52.52, 13.405, 0.19968107814067937], [48.137, 11.575, 0.3233408700391578], [53.551, 9.993, 0.23422929612093726], [51.5074, -0.1278, 0.23203175774385543], [55.6761, 12.5683, 0.21790143990209832], [47.3769, 8.5417, 0.382740209456934], [48.8566, 2.3522, 0.24327439532433476], [41.9028, 12.4964, 0.3633240960510552], [40.7128, -74.006, 0.4358391014740713], [34.0522, -118.2437, 0.25805309092775], [35.6895, 139.6917, 0.6832326339978989], [-33.8688, 151.2093, 0.5165971247345079], [28.6139, 77.209, 0.6743704604859688], [27.7172, 85.324, 0.6359045468283704], [-0.1807, -78.4678, 0.5996198991236242], [21.3069, -157.8583, 0.577349723305695]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 1,
+  "radius": 25,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_68592364d04bf450ec302a3fd2838714.addTo(map_f52f68c37741ff8cb101e741f6264fd0);
+        
+</script>
+</html>

@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Outputs: only ignore cached fetched data
+outputs/fetched_data.pkl
+
+# IDE / editor configs
+.vscode/
+*.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
